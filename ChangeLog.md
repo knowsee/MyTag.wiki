@@ -1,6 +1,11 @@
 # MyTag 更新日誌
 
 &copy; 版權所有
+## 2018.08.20
+1. 接入One Passbook for final
+2. 接入SS-panel for vpn
+3. Create User System inside
+4. Fixed bug
 
 ## 2018.02.03
 1. 首页引入文章
