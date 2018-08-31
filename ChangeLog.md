@@ -1,6 +1,13 @@
 # MyTag 更新日誌
 
 &copy; 版權所有
+## 2018.08.31
+1. 修复了长久以来的short code 文件覆盖问题
+2. 修复了 hkcc eduhk ouhk vtc 等学校的课表问题
+3. 修复了接口问题
+4. 增加了回复
+5. 一些细节调整与修复
+
 ## 2018.08.20
 1. 接入One Passbook for final
 2. 接入SS-panel for vpn
